@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="吕思远 - AI 视频设计师 / AIGC 视频创意设计师 作品集">
+    <title>LU SIYUAN — AI Video Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Outfit:wght@200;300;400;500;600;700&family=Noto+Sans+SC:wght@200;300;400;500;700;900&family=JetBrains+Mono+Display:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Noise overlay -->
+    <div class="noise-film" aria-hidden="true"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-mark">
+            <span class="loader-bar"></span>
+            <span class="loader-num">00 / 06</span>
+        </div>
+        <div class="loader-text">
+            <span>LUI · SIYUAN</span>
+            <span class="loader-sub">PORTFOLIO — LOADING</span>
+        </div>
+        <div class="loader-progress"><span></span></div>
+    </div>
+
+    <!-- Custom cursor -->
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Top Nav -->
+    <header class="nav" id="nav">
+        <div class="nav-bar">
+            <div class="nav-brand">
+                <button class="lang-switch" id="langSwitch" aria-label="切换中英文">
+                    <span class="lang-text">中</span>
+                </button>
+                <span class="brand-name" data-zh="Lu Siyuan" data-en="Lu Siyuan">Lu Siyuan<em data-zh="/AI 视频设计师" data-en="/AI Video Designer">/AI Video Designer</em></span>
+            </div>
+            <nav class="nav-main" id="navMain">
+                <a href="#hero" class="nav-link active"><span class="idx">00</span><span data-zh="首页" data-en="Index">首页</span></a>
+                <a href="#about" class="nav-link"><span class="idx">01</span><span data-zh="关于" data-en="About">关于</span></a>
+                <a href="#experience" class="nav-link"><span class="idx">02</span><span data-zh="经历" data-en="Experience">经历</span></a>
+                <a href="#works" class="nav-link"><span class="idx">03</span><span data-zh="作品" data-en="Works">作品</span></a>
+                <a href="#skills" class="nav-link"><span class="idx">04</span><span data-zh="技能" data-en="Toolkit">技能</span></a>
+                <a href="#contact" class="nav-link"><span class="idx">05</span><span data-zh="联系" data-en="Contact">联系</span></a>
+            </nav>
+            <div class="nav-meta">
+                <span>Hangzhou</span>
+                <span class="dot">◆</span>
+                <span id="clock">00:00:00</span>
+            </div>
+            <button class="nav-burger" id="navBurger" aria-label="menu"><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- Fixed rails -->
+    <div class="rail rail-left">
+        <div class="rail-content">
+            <span class="rail-text">SCROLL · DOWN</span>
+            <span class="rail-line"></span>
+            <span class="rail-mark">V.2026</span>
+        </div>
+    </div>
+    <div class="rail rail-right">
+        <div class="rail-content">
+            <span class="rail-mark">AVAILABLE</span>
+            <span class="rail-line"></span>
+            <span class="rail-text">FOR · HIRE</span>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-marquee" aria-hidden="true">
+            <span>AIGC · VIDEO · MOTION · CINEMA · STORY · AI · FRAME · </span>
+            <span>AIGC · VIDEO · MOTION · CINEMA · STORY · AI · FRAME · </span>
+        </div>
+
+        <div class="hero-shell">
+            <div class="hero-kicker reveal-item">
+                <span class="kicker-tag" data-zh="№ 001 — 作品集 / 2026" data-en="№ 001 — PORTFOLIO / 2026">№ 001 — 作品集 / 2026</span>
+                <span class="kicker-sep"></span>
+                <span class="kicker-date">REV.03.30 / HANGZHOU</span>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="line"><span class="t-mask"><span class="t-inner">LU</span></span></span>
+                <span class="line italic"><span class="t-mask"><span class="t-inner">SIYUAN</span></span></span>
+                <span class="line cn" data-en="" data-zh=""><span class="t-mask"><span class="t-inner">吕思远</span></span></span>
+                <span class="line role"><span class="t-mask"><span class="t-inner" data-zh="AI 视频设计师" data-en="AI Video Designer">AI 视频设计师</span></span></span>
+            </h1>
+
+            <div class="hero-meta-row reveal-item">
+                <div class="hero-lead">
+                    <p data-zh="用 AIGC 重塑影像语言，让每一帧都成为叙事。<br>从剧本到成片，从灵感到镜头——专注 AI 视频全链路创作。" data-en="Reimagining video language with AIGC — every frame tells a story.<br>From script to final cut, from inspiration to frame — focused on the full AI video production pipeline.">用 AIGC 重塑影像语言，让每一帧都成为叙事。<br>
+                    从剧本到成片，从灵感到镜头——专注 AI 视频全链路创作。</p>
+                </div>
+                <div class="hero-chips">
+                    <span>#Libtv</span>
+                    <span>#Runway</span>
+                    <span>#Pika</span>
+                    <span>#可灵</span>
+                    <span>#即梦</span>
+                    <span>#SD</span>
+                    <span>#MJ</span>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-block reveal-item">
+                    <span class="s-label">YEAR</span>
+                    <span class="s-num" data-target="1.5">0</span>
+                    <span class="s-unit">YEARS</span>
+                    <span class="s-sub" data-zh="AI 视频行业经验" data-en="Years of AI video experience">AI 视频行业经验</span>
+                </div>
+                <div class="stat-block reveal-item">
+                    <span class="s-label">PLAYS</span>
+                    <span class="s-num" data-target="265">0</span>
+                    <span class="s-unit">W+</span>
+                    <span class="s-sub" data-zh="项目累计播放量" data-en="Total project plays">项目累计播放量</span>
+                </div>
+                <div class="stat-block reveal-item">
+                    <span class="s-label">PROJECTS</span>
+                    <span class="s-num" data-target="6">0</span>
+                    <span class="s-unit">KEY WORKS</span>
+                    <span class="s-sub" data-zh="覆盖短剧 / TVC / 广告" data-en="Drama / TVC / Ads">覆盖短剧 / TVC / 广告</span>
+                </div>
+                <div class="stat-block reveal-item">
+                    <span class="s-label">SCORE</span>
+                    <span class="s-num" data-target="8.5">0</span>
+                    <span class="s-unit">/ 10</span>
+                    <span class="s-sub" data-zh="甲方画面写实评分" data-en="Client realism score">甲方画面写实评分</span>
+                </div>
+            </div>
+
+            <div class="hero-cta reveal-item">
+                <a href="#works" class="cta-btn primary">
+                    <span class="cta-label" data-zh="查看作品" data-en="View Works">查看作品</span>
+                    <span class="cta-arrow">↗</span>
+                </a>
+                <a href="#contact" class="cta-btn ghost">
+                    <span class="cta-label" data-zh="开始合作" data-en="Start a Project">开始合作</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span class="hb-item"><span>SCROLL</span><span class="hb-line"></span><span>↓</span></span>
+            <span class="hb-item">v.2026.03 / DESIGN PORTFOLIO</span>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+        <div class="sec-head">
+            <span class="sec-num">№ 01 —</span>
+            <h2 class="sec-title"><span>About</span><span class="slash">/</span><span class="cn" data-zh="关于" data-en="About">关于</span></h2>
+            <p class="sec-intro">DESIGNER · STORYTELLER · AI ENTHUSIAST</p>
+        </div>
+
+        <div class="about-layout">
+            <div class="about-col left">
+                <div class="portrait-card reveal-item">
+                    <div class="portrait-frame">
+                        <svg viewBox="0 0 240 300" class="portrait-svg">
+                            <defs>
+                                <linearGradient id="pGrad" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#e8dcc4"/>
+                                    <stop offset="100%" stop-color="#8a7246"/>
+                                </linearGradient>
+                                <radialGradient id="pGlow" cx="50%" cy="40%" r="50%">
+                                    <stop offset="0%" stop-color="rgba(232,220,196,0.35)"/>
+                                    <stop offset="100%" stop-color="rgba(232,220,196,0)"/>
+                                </radialGradient>
+                            </defs>
+                            <rect width="240" height="300" fill="url(#pGlow)"/>
+                            <circle cx="120" cy="110" r="50" fill="none" stroke="url(#pGrad)" stroke-width="1"/>
+                            <path d="M50,260 Q120,170 190,260" fill="none" stroke="url(#pGrad)" stroke-width="1"/>
+                            <circle cx="120" cy="110" r="50" fill="url(#pGrad)" opacity="0.08"/>
+                            <path d="M120,70 L126,85 L142,87 L129,97 L133,113 L120,104 L107,113 L111,97 L98,87 L114,85 Z" fill="url(#pGrad)" opacity="0.7"/>
+                            <text x="120" y="285" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#b7a47a" letter-spacing="4">LV · SIYUAN</text>
+                        </svg>
+                        <span class="pf-tag">PORTRAIT · 001</span>
+                        <span class="pf-tag r">EST. 2020</span>
+                    </div>
+                </div>
+
+                <ul class="info-list reveal-item">
+                    <li><span>NAME</span><em data-zh="吕思远 / Lu Siyuan" data-en="Lu Siyuan">吕思远 / Lu Siyuan</em></li>
+                    <li><span>GENDER</span><em data-zh="男 / Male" data-en="Male">男 / Male</em></li>
+                    <li><span>AGE</span><em>25</em></li>
+                    <li><span>EDUCATION</span><em data-zh="本科 · 平面设计" data-en="Bachelor · Graphic Design">本科 · 平面设计</em></li>
+                    <li><span>CITY</span><em>杭州 / Hangzhou</em></li>
+                    <li><span>ONBOARDING</span><em data-zh="1 周内" data-en="Within 1 week">1 周内</em></li>
+                    <li><span>FOCUS</span><em data-zh="AI 视频设计 · AIGC 创意" data-en="AI Video Design · AIGC Creativity">AI 视频设计 · AIGC 创意</em></li>
+                </ul>
+            </div>
+
+            <div class="about-col right">
+                <div class="manifesto reveal-item">
+                    <span class="m-label" data-zh="DESIGN MANIFESTO —" data-en="DESIGN MANIFESTO —">DESIGN MANIFESTO —</span>
+                    <p class="m-text" data-zh="平面设计<span class=&quot;hl&quot;>科班出身</span>，自主转型 AI 视频赛道。<br>
+                        从<span class="hl">构图、色彩、光影</span>出发，借由 Libtv / Runway / SD 等工具，<br>
+                        把商业需求转化为<span class="hl">有质感、有温度</span>的影像。<br>
+                        相信：<em class="big">AI 是笔，不是替代品。</em>" data-en="Trained in graphic design, self-taught in AI video.<br>From <span class=&quot;hl&quot;>composition, color, light &amp; shadow</span>, via Libtv / Runway / SD,<br>turning business needs into <span class=&quot;hl&quot;>textured, emotive</span> imagery.<br>Belief: <em class=&quot;big&quot;>AI is a pen, not a replacement.</em>">
+                        平面设计<span class="hl">科班出身</span>，自主转型 AI 视频赛道。<br>
+                        从<span class="hl">构图、色彩、光影</span>出发，借由 Libtv / Runway / SD 等工具，<br>
+                        把商业需求转化为<span class="hl">有质感、有温度</span>的影像。<br>
+                        相信：<em class="big">AI 是笔，不是替代品。</em>
+                    </p>
+                </div>
+
+                <div class="edu-card reveal-item">
+                    <div class="edu-head">
+                        <span class="edu-tag">№ ACADEMIC</span>
+                        <span class="edu-year">2020.09 — 2024.06</span>
+                    </div>
+                    <div class="edu-body">
+                        <h3>XX 师范大学 <em>· 平面设计专业</em></h3>
+                        <div class="edu-row">
+                            <span>主修课程</span>
+                            <div class="chips">
+                                <i>视觉传达</i><i>动态图形</i><i>影视后期</i><i>数字插画</i><i>分镜设计</i><i>品牌视觉</i>
+                            </div>
+                        </div>
+                        <div class="edu-row">
+                            <span>荣誉</span>
+                            <div class="trophies">
+                                <p>◆ 校级视觉设计大赛 二等奖</p>
+                                <p>◆ 优秀毕业设计（动态视觉方向）</p>
+                            </div>
+                        </div>
+                        <div class="edu-row">
+                            <span>实践</span>
+                            <p class="p-text">校影视协会视觉组负责人，累计参与 <b>12 部</b> 校园短片的视觉包装工作。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience">
+        <div class="sec-head">
+            <span class="sec-num">№ 02 —</span>
+            <h2 class="sec-title"><span>Experience</span><span class="slash">/</span><span class="cn" data-zh="经历" data-en="Experience">经历</span></h2>
+            <p class="sec-intro">A CAREER IN MOTION · DESIGN → AI VIDEO</p>
+        </div>
+
+        <div class="exp-timeline">
+            <div class="exp-line"></div>
+            <div class="exp-node reveal-item">
+                <div class="exp-date">
+                    <span>2024</span>
+                    <span class="dash">—</span>
+                    <span>2025</span>
+                </div>
+                <div class="exp-body">
+                    <div class="exp-role">
+                        <h3 data-zh="视觉设计师 <em>→ AI 视频设计师</em>" data-en="Visual Designer → AI Video Designer">视觉设计师 <em>→ AI 视频设计师</em></h3>
+                        <span class="exp-company" data-zh="XX 电商科技有限公司" data-en="XX E-commerce Technology Co., Ltd.">XX 电商科技有限公司</span>
+                    </div>
+                    <ul class="exp-list">
+                        <li data-zh="主导 <b>3 次 618 / 双 11</b> 大促视觉全案，店铺页面点击率平均提升 <b>18%</b>。" data-en="Led <b>3 major 618 / Double 11</b> promotion visual projects; store CTR increased by <b>18%</b> on average.">主导 <b>3 次 618 / 双 11</b> 大促视觉全案，店铺页面点击率平均提升 <b>18%</b>。</li>
+                        <li data-zh="完成商品开箱、场景化展示类短视频 <b>40+ 条</b>，搭建店铺短视频内容标准规范。" data-en="Produced <b>40+</b> unboxing and lifestyle short videos; established in-house content standards.">完成商品开箱、场景化展示类短视频 <b>40+ 条</b>，搭建店铺短视频内容标准规范。</li>
+                        <li data-zh="将 AI 工具引入电商素材生产流程，单条视频制作周期从 <b>3 天 → 8 小时</b>。" data-en="Integrated AI tools into e-commerce pipeline; single video production reduced from <b>3 days → 8 hours</b>.">将 AI 工具引入电商素材生产流程，单条视频制作周期从 <b>3 天 → 8 小时</b>。</li>
+                        <li data-zh="统筹视觉物料排期与交付，保障大促节点素材 <b>零延迟</b>上线。" data-en="Coordinated visual assets scheduling; ensured <b>zero-delay</b> delivery for all major promotions.">统筹视觉物料排期与交付，保障大促节点素材 <b>零延迟</b>上线。</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span data-zh="电商视觉" data-en="E-commerce Visual">电商视觉</span><span data-zh="AIGC 流程" data-en="AIGC Workflow">AIGC 流程</span><span data-zh="团队协作" data-en="Teamwork">团队协作</span><span data-zh="项目管理" data-en="PM">项目管理</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="section works" id="works">
+        <div class="sec-head">
+            <span class="sec-num">№ 03 —</span>
+            <h2 class="sec-title"><span>Selected</span><span class="slash">/</span><span class="cn" data-zh="作品" data-en="Works">作品</span></h2>
+            <p class="sec-intro">SIX KEY PROJECTS · 2025</p>
+        </div>
+
+        <div class="works-grid">
+            <!-- Work 1 -->
+            <a class="work-link" href="detail-1.html" target="_blank" rel="noopener">
+            <article class="work-card reveal-item" data-id="1">
+                <div class="work-cover" style="--c1:#2a1f18;--c2:#4a3020;">
+                    <div class="cover-inner">
+                        <span class="w-num">01</span>
+                        <div class="cover-meta">
+                            <span>AI · LIVE-ACTION DRAMA</span>
+                            <span class="cover-line"></span>
+                            <span data-zh="《通勤边界》" data-en="Commuting Boundary">《通勤边界》</span>
+                        </div>
+                    </div>
+                    <div class="cover-index">
+                        <span>01 / 06</span>
+                        <span>2025.03</span>
+                    </div>
+                </div>
+                <div class="work-content">
+                    <div class="work-head">
+                        <h3 data-zh="《通勤边界》" data-en="Commuting Boundary">《通勤边界》</h3>
+                        <span class="work-role" data-zh="项目负责人 · AI 视频设计师" data-en="Project Lead · AI Video Designer">项目负责人 · AI 视频设计师</span>
+                    </div>
+                    <p class="work-desc" data-zh="都市职场题材现实主义短片，聚焦当代年轻人职场与生活边界议题，用于短视频平台剧情号投放。" data-en="A realistic urban workplace drama exploring the boundary between work and life for young adults, released on short-video drama channels.">都市职场题材现实主义短片，聚焦当代年轻人职场与生活边界议题，用于短视频平台剧情号投放。</p>
+                    <div class="work-block">
+                        <span class="wb-label">ROLE</span>
+                        <p data-zh="独立完成剧本 / 分镜 / AI 真人素材生成（Libtv 数字人驱动 + 场景生成）/ 后期调色 / 音效配乐全流程。" data-en="End-to-end: script, storyboard, AI live-action generation (Libtv digital human + scene), color grading, sound design and music.">独立完成剧本 / 分镜 / AI 真人素材生成（Libtv 数字人驱动 + 场景生成）/ 后期调色 / 音效配乐全流程。</p>
+                    </div>
+                    <div class="work-stats">
+                        <div><b>120w+</b><span data-zh="抖音累计播放" data-en="Total plays on Douyin">抖音累计播放</span></div>
+                        <div><b>38%</b><span data-zh="单集完播率" data-en="Completion rate">单集完播率</span></div>
+                        <div><b>2.1w</b><span data-zh="账号涨粉" data-en="New followers">账号涨粉</span></div>
+                        <div><b>8.5/10</b><span data-zh="甲方写实评分" data-en="Client realism score">甲方写实评分</span></div>
+                    </div>
+                </div>
+            </article>
+            </a>
+
+            <!-- Work 2 -->
+            <a class="work-link" href="detail-2.html" target="_blank" rel="noopener">
+            <article class="work-card reveal-item" data-id="2">
+                <div class="work-cover" style="--c1:#1a1020;--c2:#3d2040;">
+                    <div class="cover-inner">
+                        <span class="w-num">02</span>
+                        <div class="cover-meta">
+                            <span>AI · LIVE-ACTION DRAMA</span>
+                            <span class="cover-line"></span>
+                            <span data-zh="《日落信笺》" data-en="Sunset Letter">《日落信笺》</span>
+                        </div>
+                    </div>
+                    <div class="cover-index">
+                        <span>02 / 06</span>
+                        <span>2025.05</span>
+                    </div>
+                </div>
+                <div class="work-content">
+                    <div class="work-head">
+                        <h3 data-zh="《日落信笺》" data-en="Sunset Letter">《日落信笺》</h3>
+                        <span class="work-role" data-zh="AI 视频设计师" data-en="AI Video Designer">AI 视频设计师</span>
+                    </div>
+                    <p class="work-desc" data-zh="治愈系都市情感短片，为茶饮品牌定制软性植入内容，讲述城市陌生人之间的温暖羁绊。" data-en="A healing urban emotional short film with soft product placement for a tea brand, portraying gentle bonds between strangers in the city.">治愈系都市情感短片，为茶饮品牌定制软性植入内容，讲述城市陌生人之间的温暖羁绊。</p>
+                    <div class="work-block">
+                        <span class="wb-label">ROLE</span>
+                        <p data-zh="负责全部 AI 真人镜头生成，Libtv 精细化表情与肢体；PS 修复 AI 瑕疵；PR 完成镜头组接与节奏把控。" data-en="All AI live-action shots generated in Libtv with refined facial expression & body language; Photoshop retouching; Premiere Pro editing & pacing.">负责全部 AI 真人镜头生成，Libtv 精细化表情与肢体；PS 修复 AI 瑕疵；PR 完成镜头组接与节奏把控。</p>
+                    </div>
+                    <div class="work-stats">
+                        <div><b>10000+</b><span data-zh="视频号转发" data-en="WeChat Channel shares">视频号转发</span></div>
+                        <div><b>92%</b><span data-zh="正面评论占比" data-en="Positive comments">正面评论占比</span></div>
+                        <div><b>+27%</b><span data-zh="品牌搜索量" data-en="Brand search volume">品牌搜索量</span></div>
+                    </div>
+                </div>
+            </article>
+            </a>
+
+            <!-- Work 3 -->
+            <a class="work-link" href="detail-3.html" target="_blank" rel="noopener">
+            <article class="work-card reveal-item" data-id="3">
+                <div class="work-cover" style="--c1:#0f1a25;--c2:#253858;">
+                    <div class="cover-inner">
+                        <span class="w-num">03</span>
+                        <div class="cover-meta">
+                            <span>AI · 2D ANIMATION</span>
+                            <span class="cover-line"></span>
+                            <span data-zh="《星落便利店》" data-en="Starfall Convenience Store">《星落便利店》</span>
+                        </div>
+                    </div>
+                    <div class="cover-index">
+                        <span>03 / 06</span>
+                        <span>2025.02</span>
+                    </div>
+                </div>
+                <div class="work-content">
+                    <div class="work-head">
+                        <h3 data-zh="《星落便利店》" data-en="Starfall Convenience Store">《星落便利店》</h3>
+                        <span class="work-role" data-zh="主创 · AI 动画设计师" data-en="Creator · AI Animation Designer">主创 · AI 动画设计师</span>
+                    </div>
+                    <p class="work-desc" data-zh="奇幻治愈系 2D 动画短剧，讲述深夜便利店发生的奇幻小故事，面向年轻女性受众。" data-en="A fantasy-healing 2D animation short, telling magical stories happening in a late-night convenience store, targeting young female audiences.">奇幻治愈系 2D 动画短剧，讲述深夜便利店发生的奇幻小故事，面向年轻女性受众。</p>
+                    <div class="work-block">
+                        <span class="wb-label">ROLE</span>
+                        <p data-zh="人物设定、场景原画 AI 生成；AI 视频工具实现原画动态化与运镜；统筹 3 人小组素材产出与风格统一。" data-en="Character design & scene artwork via AI; AI-video tool animation & camera moves; coordinating a 3-person team for consistent output.">人物设定、场景原画 AI 生成；AI 视频工具实现原画动态化与运镜；统筹 3 人小组素材产出与风格统一。</p>
+                    </div>
+                    <div class="work-stats">
+                        <div><b>85w+</b><span data-zh="B 站播放" data-en="Bilibili plays">B 站播放</span></div>
+                        <div><b>1.2w</b><span data-zh="追番人数" data-en="Followers">追番人数</span></div>
+                        <div><b>3</b><span data-zh="自媒体推荐" data-en="Self-media features">自媒体推荐</span></div>
+                    </div>
+                </div>
+            </article>
+            </a>
+
+            <!-- Work 4 -->
+            <a class="work-link" href="detail-4.html" target="_blank" rel="noopener">
+            <article class="work-card reveal-item" data-id="4">
+                <div class="work-cover" style="--c1:#1a1a1a;--c2:#3d2e1a;">
+                    <div class="cover-inner">
+                        <span class="w-num">04</span>
+                        <div class="cover-meta">
+                            <span>AI · 3D ANIMATION</span>
+                            <span class="cover-line"></span>
+                            <span data-zh="《废品星球》" data-en="Trash Planet">《废品星球》</span>
+                        </div>
+                    </div>
+                    <div class="cover-index">
+                        <span>04 / 06</span>
+                        <span>2025.04</span>
+                    </div>
+                </div>
+                <div class="work-content">
+                    <div class="work-head">
+                        <h3 data-zh="《废品星球》" data-en="Trash Planet">《废品星球》</h3>
+                        <span class="work-role" data-zh="AI 动画设计师" data-en="AI Animation Designer">AI 动画设计师</span>
+                    </div>
+                    <p class="work-desc" data-zh="科幻轻喜剧 3D 动画短剧，围绕环保主题展开荒诞剧情，用于环保公益宣传。" data-en="A sci-fi comedy 3D animation short with absurdist plot around environmental protection, used for public welfare campaigns.">科幻轻喜剧 3D 动画短剧，围绕环保主题展开荒诞剧情，用于环保公益宣传。</p>
+                    <div class="work-block">
+                        <span class="wb-label">ROLE</span>
+                        <p data-zh="AIGC 批量生成角色与废土场景；镜头动态化与转场；配合导演优化节奏；负责后期特效与音效合成。" data-en="AIGC batch generation of characters & wasteland scenes; animation & transitions; pacing with director; post-VFX & sound design.">AIGC 批量生成角色与废土场景；镜头动态化与转场；配合导演优化节奏；负责后期特效与音效合成。</p>
+                    </div>
+                    <div class="work-stats">
+                        <div><b>60w+</b><span data-zh="全网播放" data-en="Total plays">全网播放</span></div>
+                        <div><b data-zh="优秀" data-en="Excellent">优秀</b><span data-zh="公益展映" data-en="Public welfare screening">公益展映</span></div>
+                        <div><b data-zh="多家" data-en="Multiple">多家</b><span data-zh="政务转载" data-en="Government reprints">政务转载</span></div>
+                    </div>
+                </div>
+            </article>
+            </a>
+
+            <!-- Work 5 -->
+            <a class="work-link" href="detail-5.html" target="_blank" rel="noopener">
+            <article class="work-card reveal-item" data-id="5">
+                <div class="work-cover" style="--c1:#1a0f1a;--c2:#3d2235;">
+                    <div class="cover-inner">
+                        <span class="w-num">05</span>
+                        <div class="cover-meta">
+                            <span>BRAND · TVC</span>
+                            <span class="cover-line"></span>
+                            <span data-zh="护肤品牌 TVC" data-en="Skincare Brand TVC">护肤品牌 TVC</span>
+                        </div>
+                    </div>
+                    <div class="cover-index">
+                        <span>05 / 06</span>
+                        <span>2025.06</span>
+                    </div>
+                </div>
+                <div class="work-content">
+                    <div class="work-head">
+                        <h3 data-zh="护肤品牌新品 TVC" data-en="Skincare New Product TVC">护肤品牌新品 TVC</h3>
+                        <span class="work-role" data-zh="AI 视频设计师" data-en="AI Video Designer">AI 视频设计师</span>
+                    </div>
+                    <p class="work-desc" data-zh="某国货护肤品牌抗老新品 15 秒 TVC 广告，用于电商平台首页与线下电梯媒体投放。" data-en="A 15-second TVC for an anti-aging product of a domestic skincare brand, aired on e-commerce homepages and elevator OOH media.">某国货护肤品牌抗老新品 15 秒 TVC 广告，用于电商平台首页与线下电梯媒体投放。</p>
+                    <div class="work-block">
+                        <span class="wb-label">ROLE</span>
+                        <p data-zh="基于 brief 输出创意分镜；AI 生成产品场景图与真人演示；产品特效包装与精修；保障院线级画面质感。" data-en="Creative storyboard from brief; AI-generated product scene & live-action demo; product VFX & retouching; cinematic-quality output.">基于 brief 输出创意分镜；AI 生成产品场景图与真人演示；产品特效包装与精修；保障院线级画面质感。</p>
+                    </div>
+                    <div class="work-stats">
+                        <div><b>+22%</b><span data-zh="详情页转化" data-en="Product page conversion">详情页转化</span></div>
+                        <div><b data-zh="2 条" data-en="2 projects">2 条</b><span data-zh="甲方复购" data-en="Client reorders">甲方复购</span></div>
+                        <div><b data-zh="院线级" data-en="Cinematic">院线级</b><span data-zh="画面质感" data-en="Visual quality">画面质感</span></div>
+                    </div>
+                </div>
+            </article>
+            </a>
+
+            <!-- Work 6 -->
+            <a class="work-link" href="detail-6.html" target="_blank" rel="noopener">
+            <article class="work-card reveal-item" data-id="6">
+                <div class="work-cover" style="--c1:#0f1520;--c2:#222d42;">
+                    <div class="cover-inner">
+                        <span class="w-num">06</span>
+                        <div class="cover-meta">
+                            <span>BRAND · 618 AD</span>
+                            <span class="cover-line"></span>
+                            <span data-zh="数码品牌 618" data-en="Digital Brand 618">数码品牌 618</span>
+                        </div>
+                    </div>
+                    <div class="cover-index">
+                        <span>06 / 06</span>
+                        <span>2025.05</span>
+                    </div>
+                </div>
+                <div class="work-content">
+                    <div class="work-head">
+                        <h3 data-zh="数码品牌 618 创意剧情广告" data-en="Digital Brand 618 Creative Ad">数码品牌 618 创意剧情广告</h3>
+                        <span class="work-role" data-zh="项目统筹 · AI 视频设计师" data-en="Project Coordinator · AI Video Designer">项目统筹 · AI 视频设计师</span>
+                    </div>
+                    <p class="work-desc" data-zh="30 秒反转剧情广告，以「职场效率逆袭」为核心剧情，植入数码产品核心卖点，用于抖音信息流投放。" data-en="A 30-second reversal ad featuring &quot;workplace efficiency come-back&quot; story with digital product highlights, running in Douyin feeds.">30 秒反转剧情广告，以「职场效率逆袭」为核心剧情，植入数码产品核心卖点，用于抖音信息流投放。</p>
+                    <div class="work-block">
+                        <span class="wb-label">ROLE</span>
+                        <p data-zh="主导剧本创意与反转设计；统筹 AI 素材 / 实拍补拍 / 后期合成；AI 降低成本；把控创意风格与交付节奏。" data-en="Led script & reversal design; coordinated AI assets / live-action pickups / post compositing; AI cost-savings; style & delivery pacing.">主导剧本创意与反转设计；统筹 AI 素材 / 实拍补拍 / 后期合成；AI 降低成本；把控创意风格与交付节奏。</p>
+                    </div>
+                    <div class="work-stats">
+                        <div><b>1:4.2</b><span>ROI</span></div>
+                        <div><b data-zh="Top3" data-en="Top 3">Top3</b><span data-zh="618 投放" data-en="618 campaign">618 投放</span></div>
+                        <div><b data-zh="领先" data-en="Leading">领先</b><span data-zh="行业均值" data-en="Industry average">行业均值</span></div>
+                    </div>
+                </div>
+            </article>
+            </a>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+        <div class="sec-head">
+            <span class="sec-num">№ 04 —</span>
+            <h2 class="sec-title"><span>Toolkit</span><span class="slash">/</span><span class="cn" data-zh="技能" data-en="Toolkit">技能</span></h2>
+            <p class="sec-intro">SKILLS · SOFTWARE · CAPABILITY</p>
+        </div>
+
+        <div class="skill-grid">
+            <div class="skill-card reveal-item">
+                <div class="sk-head">
+                    <span class="sk-no">01</span>
+                    <h3 data-zh="AIGC 视频创作" data-en="AIGC Video Creation">AIGC 视频创作</h3>
+                </div>
+                <ul>
+                    <li><b>Libtv</b> · <span data-zh="AI 真人视频 / 数字人驱动 / 镜头动态化" data-en="AI live-action / digital human / shot animation">AI 真人视频 / 数字人驱动 / 镜头动态化</span></li>
+                    <li><b>Runway · Pika · 可灵 · 即梦</b> · <span data-zh="多风格 AI 视频产出" data-en="Multi-style AI video production">多风格 AI 视频产出</span></li>
+                    <li><b>SD · Midjourney</b> · <span data-zh="人物 / 场景 / 产品素材生成" data-en="Character / scene / product asset generation">人物 / 场景 / 产品素材生成</span></li>
+                    <li data-zh="瑕疵修复 / 一致性优化 · 降低 AI 穿帮" data-en="Defect fix / consistency polish · reduce AI artifacting">瑕疵修复 / 一致性优化 · 降低 AI 穿帮</li>
+                </ul>
+            </div>
+            <div class="skill-card reveal-item">
+                <div class="sk-head">
+                    <span class="sk-no">02</span>
+                    <h3 data-zh="设计与后期" data-en="Design & Post-production">设计与后期</h3>
+                </div>
+                <ul>
+                    <li><b>Photoshop</b> · <span data-zh="AI 精修 / 合成 / 海报 / 修图" data-en="AI retouch / compositing / poster / photo edit">AI 精修 / 合成 / 海报 / 修图</span></li>
+                    <li><b>Premiere · 剪映专业版</b> · <span data-zh="剪辑 / 调色 / 字幕包装" data-en="Editing / color grading / subtitle packaging">剪辑 / 调色 / 字幕包装</span></li>
+                    <li><b>After Effects</b> · <span data-zh="动态图形 / 转场 / 产品特效" data-en="Motion graphics / transitions / product VFX">动态图形 / 转场 / 产品特效</span></li>
+                </ul>
+            </div>
+            <div class="skill-card reveal-item">
+                <div class="sk-head">
+                    <span class="sk-no">03</span>
+                    <h3 data-zh="内容创作" data-en="Content Creation">内容创作</h3>
+                </div>
+                <ul>
+                    <li data-zh="独立剧本 · 短剧 / 广告 / 剧情短片创意" data-en="Independent script · drama / ad / short drama concepts">独立剧本 · 短剧 / 广告 / 剧情短片创意</li>
+                    <li data-zh="分镜设计 · 镜头语言 · 光影与叙事" data-en="Storyboard · cinematography · light & shadow narrative">分镜设计 · 镜头语言 · 光影与叙事</li>
+                    <li data-zh="熟悉短视频平台算法与内容节奏" data-en="Familiar with short-video algorithm & content rhythm">熟悉短视频平台算法与内容节奏</li>
+                </ul>
+            </div>
+            <div class="skill-card reveal-item">
+                <div class="sk-head">
+                    <span class="sk-no">04</span>
+                    <h3 data-zh="综合能力" data-en="Overall Capability">综合能力</h3>
+                </div>
+                <ul>
+                    <li><b data-zh="项目统筹" data-en="Project Coordination">项目统筹</b> · <span data-zh="全流程把控 / 多项目并行" data-en="Full-process control / multi-project parallel">全流程把控 / 多项目并行</span></li>
+                    <li><b data-zh="协作沟通" data-en="Collaboration">协作沟通</b> · <span data-zh="甲方 / 运营 / 导演跨部门对接" data-en="Client / ops / director cross-team">甲方 / 运营 / 导演跨部门对接</span></li>
+                    <li><b data-zh="快速学习" data-en="Fast Learning">快速学习</b> · <span data-zh="敏感于新工具与新玩法" data-en="Sensitive to new tools & trends">敏感于新工具与新玩法</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="tool-marquee reveal-item">
+            <div class="tm-track">
+                <span>Libtv</span><em>·</em>
+                <span>Runway</span><em>·</em>
+                <span>Pika</span><em>·</em>
+                <span>可灵</span><em>·</em>
+                <span>即梦</span><em>·</em>
+                <span>Stable Diffusion</span><em>·</em>
+                <span>Midjourney</span><em>·</em>
+                <span>Photoshop</span><em>·</em>
+                <span>Premiere</span><em>·</em>
+                <span>After Effects</span><em>·</em>
+                <span>剪映专业版</span><em>·</em>
+                <span>Libtv</span><em>·</em>
+                <span>Runway</span><em>·</em>
+                <span>Pika</span><em>·</em>
+                <span>可灵</span><em>·</em>
+                <span>即梦</span><em>·</em>
+                <span>SD</span><em>·</em>
+                <span>MJ</span><em>·</em>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="section philosophy" id="philosophy">
+        <div class="sec-head">
+            <span class="sec-num">№ 05 —</span>
+            <h2 class="sec-title"><span>Philosophy</span><span class="slash">/</span><span class="cn" data-zh="优势" data-en="Advantages">优势</span></h2>
+            <p class="sec-intro">SIX REASONS TO WORK TOGETHER</p>
+        </div>
+
+        <div class="phil-list">
+            <div class="phil-row reveal-item">
+                <span class="phil-no">01</span>
+                <span class="phil-line"></span>
+                <div class="phil-body">
+                    <h3 data-zh="扎实的视觉审美基底" data-en="Solid Visual Aesthetic Foundation">扎实的视觉审美基底</h3>
+                    <p data-zh="平面设计科班出身，构图、色彩、光影审美成熟，AI 生成画面把控度高，成片质感优于纯技术型创作者。" data-en="Trained in graphic design, with mature aesthetic in composition, color and light. High control over AI-generated imagery, delivering better final quality than pure-tech creators.">平面设计科班出身，构图、色彩、光影审美成熟，AI 生成画面把控度高，成片质感优于纯技术型创作者。</p>
+                </div>
+            </div>
+            <div class="phil-row reveal-item">
+                <span class="phil-no">02</span>
+                <span class="phil-line"></span>
+                <div class="phil-body">
+                    <h3 data-zh="全链路创作能力" data-en="End-to-end Creation Ability">全链路创作能力</h3>
+                    <p data-zh="覆盖剧本 → 分镜 → AI 生成 → 后期 → 交付，独立完成从 0 到 1，降低团队沟通成本。" data-en="Covers script → storyboard → AI generation → post → delivery. Independently completes from 0 to 1, reducing team communication overhead.">覆盖剧本 → 分镜 → AI 生成 → 后期 → 交付，独立完成从 0 到 1，降低团队沟通成本。</p>
+                </div>
+            </div>
+            <div class="phil-row reveal-item">
+                <span class="phil-no">03</span>
+                <span class="phil-line"></span>
+                <div class="phil-body">
+                    <h3 data-zh="强自学与迭代能力" data-en="Strong Self-learning & Iteration">强自学与迭代能力</h3>
+                    <p data-zh="半年内掌握全品类 AI 视频工具，形成成熟的个人工作流，适配行业快速迭代节奏。" data-en="Mastered full-category AI video tools within half a year, forming a mature workflow that adapts to the fast iteration of the industry.">半年内掌握全品类 AI 视频工具，形成成熟的个人工作流，适配行业快速迭代节奏。</p>
+                </div>
+            </div>
+            <div class="phil-row reveal-item">
+                <span class="phil-no">04</span>
+                <span class="phil-line"></span>
+                <div class="phil-body">
+                    <h3 data-zh="跨领域复合思维" data-en="Cross-disciplinary Thinking">跨领域复合思维</h3>
+                    <p data-zh="兼具电商商业思维与影视内容思维，既保创意性，也兼顾商业转化与投放效果。" data-en="Combines e-commerce business thinking with film content thinking — balancing creativity with commercial conversion and campaign performance.">兼具电商商业思维与影视内容思维，既保创意性，也兼顾商业转化与投放效果。</p>
+                </div>
+            </div>
+            <div class="phil-row reveal-item">
+                <span class="phil-no">05</span>
+                <span class="phil-line"></span>
+                <div class="phil-body">
+                    <h3 data-zh="高效执行力" data-en="Efficient Execution">高效执行力</h3>
+                    <p data-zh="承接高强度项目排期，保障交付时效与成品质量，适配广告 / 短剧行业快节奏工作模式。" data-en="Handles high-intensity project schedules, ensuring delivery timeliness and quality — suited for the fast-paced ad / drama industry.">承接高强度项目排期，保障交付时效与成品质量，适配广告 / 短剧行业快节奏工作模式。</p>
+                </div>
+            </div>
+            <div class="phil-row reveal-item">
+                <span class="phil-no">06</span>
+                <span class="phil-line"></span>
+                <div class="phil-body">
+                    <h3 data-zh="持续深耕的热情" data-en="Passion for Continuous Deepening">持续深耕的热情</h3>
+                    <p data-zh="乐于持续学习行业新技术，期望在 AI 视频创意领域持续深耕，输出兼具质感与商业价值的作品。" data-en="Eager to continuously learn new industry technologies, expecting to deeply cultivate in AI video creativity and deliver works with both texture and commercial value.">乐于持续学习行业新技术，期望在 AI 视频创意领域持续深耕，输出兼具质感与商业价值的作品。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="self-card reveal-item">
+            <span class="self-mark">“</span>
+            <p class="self-text" data-zh="平面设计科班出身，自主转型 AI 视频赛道，具备从创意脚本到成片交付的全链路创作能力。<br>熟悉真人短剧、动画短剧、品牌 TVC、剧情广告等多类视频形态，<br>熟练掌握 <b>Libtv</b> 等主流 AI 视频工具与后期软件。<br><em>兼具审美、技术与商业思维，擅长用 AI 降本增效、落地优质内容。</em>" data-en="Trained in graphic design, self-transitioned into AI video — with end-to-end creation ability from concept script to final delivery.<br>Familiar with live-action drama, animation, brand TVC and dramatic ads.<br>Proficient in <b>Libtv</b> and other mainstream AI video tools & post software.<br><em>Combines aesthetic, technical and commercial thinking — good at reducing cost & improving efficiency with AI.</em>">
+                平面设计科班出身，自主转型 AI 视频赛道，具备从创意脚本到成片交付的全链路创作能力。<br>
+                熟悉真人短剧、动画短剧、品牌 TVC、剧情广告等多类视频形态，<br>
+                熟练掌握 <b>Libtv</b> 等主流 AI 视频工具与后期软件。<br>
+                <em>兼具审美、技术与商业思维，擅长用 AI 降本增效、落地优质内容。</em>
+            </p>
+            <div class="self-sign">
+                <span>— 吕思远 / Lu Siyuan</span>
+                <span class="sig-line"></span>
+                <span>AI VIDEO DESIGNER</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+        <div class="sec-head">
+            <span class="sec-num">№ 06 —</span>
+            <h2 class="sec-title"><span>Contact</span><span class="slash">/</span><span class="cn" data-zh="联系" data-en="Contact">联系</span></h2>
+            <p class="sec-intro">LET'S BUILD SOMETHING · CINEMATIC</p>
+        </div>
+
+        <div class="contact-hero">
+            <h2 class="contact-title">
+                <span data-zh="有好故事，" data-en="Got a good story,">有好故事，</span><br>
+                <span class="italic" data-zh="让我们用 AI 讲出来。" data-en="let's tell it with AI.">让我们用 AI 讲出来。</span>
+            </h2>
+            <div class="contact-avail">
+                <span class="dot-pulse"></span>
+                <span data-zh="接受全职与自由职业委托" data-en="AVAILABLE FOR FULL-TIME & FREELANCE">AVAILABLE FOR FULL-TIME & FREELANCE</span>
+            </div>
+        </div>
+
+        <div class="contact-list">
+            <a href="tel:138XXXXXXXX" class="contact-row reveal-item">
+                <span class="cr-label">PHONE</span>
+                <span class="cr-value">138-XXXX-XXXX</span>
+                <span class="cr-arrow">↗</span>
+            </a>
+            <a href="mailto:lv_siyuan@shturl" class="contact-row reveal-item">
+                <span class="cr-label">EMAIL</span>
+                <span class="cr-value">lv_siyuan@shturl.</span>
+                <span class="cr-arrow">↗</span>
+            </a>
+            <div class="contact-row reveal-item">
+                <span class="cr-label">CITY</span>
+                <span class="cr-value" data-zh="杭州 · 中国" data-en="Hangzhou, China">杭州 · Hangzhou, China</span>
+                <span class="cr-arrow">◆</span>
+            </div>
+            <div class="contact-row reveal-item">
+                <span class="cr-label">ONBOARDING</span>
+                <span class="cr-value" data-zh="1 周内可入职" data-en="Within 1 week">1 周内 / Within 1 week</span>
+                <span class="cr-arrow">◆</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="f-top">
+            <span class="f-big">LET'S<span class="it">TALK</span>.</span>
+            <span class="f-mark">◆</span>
+        </div>
+        <div class="f-mid">
+            <div class="f-brand">
+                <span class="fb-mark">LS</span>
+                <div>
+                    <p>Lu Siyuan · 吕思远</p>
+                    <em>AI Video Designer · AIGC Creative</em>
+                </div>
+            </div>
+            <div class="f-col">
+                <span>INDEX</span><a href="#hero" data-zh="↑ 返回首页" data-en="↑ Back to top">↑ 返回首页</a>
+            </div>
+            <div class="f-col">
+                <span>SOCIAL</span><em data-zh="抖音 · B 站 · 视频号" data-en="Douyin · Bilibili · WeChat Channel">抖音 · B站 · 视频号</em>
+            </div>
+        </div>
+        <div class="f-bottom">
+            <span>© 2026 LU SIYUAN</span>
+            <span data-zh="于杭州设计 ♥" data-en="DESIGNED WITH ♥ IN HANGZHOU">DESIGNED WITH ♥ IN HANGZHOU</span>
+            <span>REV.03.30</span>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button id="backTop" class="back-top" aria-label="返回顶部">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 14.5 L12 8.5 L18 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
